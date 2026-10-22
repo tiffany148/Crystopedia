@@ -109,6 +109,7 @@ const KIND_LABEL = { mineral: "Mineral", variety: "Mineral variety", rock: "Rock
 const LABEL_OVERRIDE = { "Goldstone": "Man-made glass", "Shiva Lingam": "Rock", "Mother of Pearl": "Organic gem" };
 const healing = [];
 for (const e of meta) {
+  if (e.name === "Cat's-Eye Moonstone") continue; // folded into Moonstone as an effect
   let page = e.wikidata ? byId.get(e.wikidata) : null;
   if (!page) {
     let slug = slugify(e.name);
@@ -334,8 +335,6 @@ const SEE_ALSO = {
   "White Moonstone": [["Adularia", "the mineral variety behind classic moonstone"], ["Rainbow Moonstone", "looks similar but is actually white labradorite"]],
   "Rainbow Moonstone": [["Labradorite", "rainbow moonstone is gemmologically a colourless labradorite"], ["White Moonstone", "true (orthoclase/adularia) moonstone"]],
   "Labradorite": [["Rainbow Moonstone", "the trade name for white labradorite with rainbow flashes"]],
-  "Star Moonstone": [["Cat's-Eye Moonstone", "the single-ray (chatoyant) version"]],
-  "Cat's-Eye Moonstone": [["Star Moonstone", "the multi-ray (asterism) version"], ["Cat's eye", "the classic chrysoberyl cat's-eye"]],
   "Velvet Obsidian": [["Rainbow Obsidian", "the same Mexican obsidian, known for banded rainbow sheen"]],
   "Rainbow Obsidian": [["Velvet Obsidian", "rainbow obsidian with a soft, velvety finish"]],
   "Star Garnet": [["Star Diopside", "another stone that often shows a 4-rayed star"]],
@@ -549,7 +548,7 @@ const geodes = collection("geode");
 const grp = (g, extra = []) => [...pages.filter((p) => p.facts?.group === g), ...extra.map((n) => pages.find((p) => p.title.toLowerCase() === n.toLowerCase())).filter(Boolean)]
   .filter((p, i, a) => a.indexOf(p) === i).map((p) => ({ ...card(p), facts: p.facts })).sort((a, b) => a.title.localeCompare(b.title));
 const starStones = grp("star", ["Star quartz"]);
-const catsEyes = grp("cats-eye", ["Cat's eye", "Cat's-Eye Moonstone", "Tiger's Eye", "Hawk's Eye", "Albite cat’s-eye"]);
+const catsEyes = grp("cats-eye", ["Cat's eye", "Tiger's Eye", "Hawk's Eye", "Albite cat’s-eye"]);
 const obsidians = grp("obsidian", ["Obsidian", "Snowflake Obsidian", "Apache tears", "Mahogany Obsidian", "Rainbow Obsidian"]);
 const moonstones = grp("moonstone", ["Moonstone", "Adularia", "Albite Moonstone", "Star Moonstone"]);
 const calcites = grp("calcite", ["Calcite", "Iceland spar", "Manganoan calcite", "Cobaltocalcite", "Nailhead spar", "Calcite Geode"]);
