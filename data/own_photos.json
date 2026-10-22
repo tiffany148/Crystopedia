@@ -230,11 +230,15 @@
   "credit": "Photo © Tiffany Stark"
  },
  "Green Moonstone": {
-  "src": "/assets/own/green-moonstone-uv.jpg",
-  "thumb": "/assets/own/green-moonstone-uv-sm.jpg",
-  "alt": "Green moonstone sphere under UV light",
+  "src": "/assets/own/green-moonstone-sphere.jpg",
+  "thumb": "/assets/own/green-moonstone-sphere-sm.jpg",
+  "alt": "Sage green moonstone sphere from Tiffany Stark's collection",
   "credit": "Photo © Tiffany Stark",
-  "caption": "under UV light"
+  "uv": {
+   "src": "/assets/own/green-moonstone-uv.jpg",
+   "thumb": "/assets/own/green-moonstone-uv-sm.jpg",
+   "alt": "Green moonstone sphere under UV light"
+  }
  },
  "Moonstone": {
   "gallery": [
@@ -706,5 +710,18 @@
   "thumb": "/assets/own/velvet-obsidian-moon-sm.jpg",
   "alt": "Velvet obsidian crescent moon with dark brown and black banding",
   "credit": "Photo © Tiffany Stark"
+ },
+ "Peach Moonstone": {
+  "src": "/assets/own/peach-moonstone-sphere.jpg",
+  "thumb": "/assets/own/peach-moonstone-sphere-sm.jpg",
+  "alt": "Pink-peach moonstone sphere with a silvery sheen",
+  "credit": "Photo © Tiffany Stark",
+  "gallery": [
+   {
+    "src": "/assets/own/peach-moonstone-sphere-a.jpg",
+    "thumb": "/assets/own/peach-moonstone-sphere-a-sm.jpg",
+    "alt": "Cream and peach moonstone sphere with strong sheen and natural fractures"
+   }
+  ]
  }
 }
