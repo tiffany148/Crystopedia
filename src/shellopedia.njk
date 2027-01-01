@@ -1,0 +1,63 @@
+---
+layout: base.njk
+title: Shellopedia
+description: A separate alphabetical inventory of seashells and coastal treasures from Tiffany Stark's Shellopedia.
+permalink: /shellopedia/
+bodyClass: hub
+---
+<style>
+.shell-hero{margin:1.5rem 0;padding:clamp(1.25rem,4vw,3rem);border-radius:1rem;background:linear-gradient(130deg,#073e49,#087d83 68%,#155e75);color:#fff;border:1px solid #c9a75c}
+.shell-hero h1{color:#fff;margin:.2rem 0;font-size:clamp(2rem,5vw,3.5rem)}
+.shell-hero p{max-width:65ch;margin:.6rem 0;color:#fff}
+.shell-kicker{font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#f8e4ab!important;font-size:.85rem}
+.shell-controls{display:flex;flex-wrap:wrap;gap:1rem;margin:1.5rem 0}
+.shell-controls label{display:flex;flex-direction:column;gap:.35rem;flex:1 1 15rem}
+.shell-controls input,.shell-controls select{font:inherit;border:1px solid #16858b;border-radius:.5rem;padding:.7rem;background:transparent;color:inherit;min-width:0}
+.shell-controls option{color:CanvasText;background:Canvas}
+.shell-entry{padding:.75rem 0;border-bottom:1px solid #16858b55;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.shell-entry[hidden]{display:none}
+.shell-entry-name{font-weight:700}
+.shell-entry-section{font-size:.85rem}
+</style>
+<section class="shell-hero" aria-labelledby="shell-title">
+<p class="shell-kicker">The coastal collection · Tiffany Stark</p>
+<h1 id="shell-title">Shellopedia</h1>
+<p>An Illustrated Guide to Seashells &amp; Coastal Treasures</p>
+<p>Explore the companion collection to Crystopedia, with its own specimen inventory and independent search.</p>
+</section>
+<p><a href="/">← Back to Crystopedia</a></p>
+<h2>Specimen inventory</h2>
+<p>Currently available: Section I — Gastropods. Other book sections have not yet been imported. Scientific names are transcribed from the manuscript and remain subject to verification; some entries describe groups rather than individual species.</p>
+{% if shellopedia.length %}
+<div class="shell-controls">
+<label for="shell-query">Search common or manuscript scientific names
+<input id="shell-query" type="search" placeholder="Search Shellopedia…" autocomplete="off"></label>
+<label for="shell-section">Shell category
+<select id="shell-section"><option value="">All categories</option></select></label>
+</div>
+<p id="shell-count" role="status" aria-live="polite">{{ shellopedia.length | number }} specimens</p>
+<ul id="shell-list" class="index-list">
+{% for specimen in shellopedia | sort(false, false, 'name') %}
+<li class="shell-entry" data-section="{{ specimen.section | default('') | escape }}">
+<div><span class="shell-entry-name">{{ specimen.name | escape }}</span>{% if specimen.scientificName %}<br><i>{{ specimen.scientificName | escape }}</i>{% endif %}{% if specimen.aliases %}<br><small>{{ specimen.aliases | join_(', ') | escape }}</small>{% endif %}</div>
+<span class="shell-entry-section">{{ specimen.section | default('') | escape }}</span>
+</li>
+{% endfor %}
+</ul>
+<p id="shell-empty" hidden>No specimens match your search.</p>
+<script>
+(function(){
+ const input=document.getElementById('shell-query'),section=document.getElementById('shell-section'),count=document.getElementById('shell-count'),empty=document.getElementById('shell-empty');
+ const rows=Array.from(document.querySelectorAll('#shell-list .shell-entry'));
+ const sections=Array.from(new Set(rows.map(r=>r.dataset.section).filter(Boolean))).sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}));
+ for(const s of sections){const option=document.createElement('option');option.value=s;option.textContent=s;section.append(option);}
+ const normalize=s=>s.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase();
+ function filter(){const q=normalize(input.value.trim());let n=0;for(const r of rows){r.hidden=!(normalize(r.textContent).includes(q)&&(!section.value||r.dataset.section===section.value));if(!r.hidden)n++;}count.textContent=n.toLocaleString()+' of '+rows.length.toLocaleString()+' specimens';empty.hidden=n!==0;}
+ input.addEventListener('input',filter);section.addEventListener('change',filter);filter();
+})();
+</script>
+{% else %}
+<p>The official Shellopedia master inventory has not yet been imported. This collection is being prepared separately from the mineral database.</p>
+{% endif %}
+<p><strong>Cone shell safety:</strong> Never handle live cone snails. They can deliver dangerous venomous stings.</p>
+<p class="muted">Observe living marine animals without disturbing them. Never handle unfamiliar venomous species; follow local collecting laws and conservation rules.</p>
