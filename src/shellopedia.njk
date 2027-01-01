@@ -26,13 +26,14 @@ bodyClass: hub
 <p>Explore the companion collection to Crystopedia, with its own specimen inventory and independent search.</p>
 </section>
 <p><a href="/">← Back to Crystopedia</a></p>
-<h2>Master specimen inventory</h2>
+<h2>Specimen inventory</h2>
+<p>Currently available: Section I — Gastropods. Other book sections have not yet been imported. Scientific names are transcribed from the manuscript and remain subject to verification; some entries describe groups rather than individual species.</p>
 {% if shellopedia.length %}
 <div class="shell-controls">
-<label for="shell-query">Search common or scientific names
+<label for="shell-query">Search common or manuscript scientific names
 <input id="shell-query" type="search" placeholder="Search Shellopedia…" autocomplete="off"></label>
-<label for="shell-section">Book section
-<select id="shell-section"><option value="">All sections</option></select></label>
+<label for="shell-section">Shell category
+<select id="shell-section"><option value="">All categories</option></select></label>
 </div>
 <p id="shell-count" role="status" aria-live="polite">{{ shellopedia.length | number }} specimens</p>
 <ul id="shell-list" class="index-list">
@@ -58,4 +59,5 @@ bodyClass: hub
 {% else %}
 <p>The official Shellopedia master inventory has not yet been imported. This collection is being prepared separately from the mineral database.</p>
 {% endif %}
+<p><strong>Cone shell safety:</strong> Never handle live cone snails. They can deliver dangerous venomous stings.</p>
 <p class="muted">Observe living marine animals without disturbing them. Never handle unfamiliar venomous species; follow local collecting laws and conservation rules.</p>

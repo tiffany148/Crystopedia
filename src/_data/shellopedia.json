@@ -1,1 +1,828 @@
-[]
+[
+  {
+    "name": "Lettered Olive",
+    "scientificName": "Oliva sayana",
+    "section": "I · Gastropods — Olives & dwarf olives",
+    "manuscriptPage": 5,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Purple Olive",
+    "scientificName": "Callianax biplicata",
+    "section": "I · Gastropods — Olives & dwarf olives",
+    "manuscriptPage": 5,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Rice Olive",
+    "scientificName": "Olivellidae",
+    "section": "I · Gastropods — Olives & dwarf olives",
+    "manuscriptPage": 5,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Variable Dwarf Olive",
+    "scientificName": "Olivellidae",
+    "section": "I · Gastropods — Olives & dwarf olives",
+    "manuscriptPage": 5,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Common Olive",
+    "scientificName": "Oliva spp.",
+    "section": "I · Gastropods — Olives & dwarf olives",
+    "manuscriptPage": 5,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Golden Olive",
+    "scientificName": "Oliva spp.",
+    "section": "I · Gastropods — Olives & dwarf olives",
+    "manuscriptPage": 6,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Netted Olive",
+    "scientificName": "Oliva reticularis",
+    "section": "I · Gastropods — Olives & dwarf olives",
+    "manuscriptPage": 6,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Inflated Olive",
+    "scientificName": "Oliva spp.",
+    "section": "I · Gastropods — Olives & dwarf olives",
+    "manuscriptPage": 6,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Dwarf Olives",
+    "scientificName": "Olivellidae",
+    "section": "I · Gastropods — Olives & dwarf olives",
+    "manuscriptPage": 6,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Tiny Dwarf Olive",
+    "scientificName": "Olivella pusilla",
+    "section": "I · Gastropods — Olives & dwarf olives",
+    "manuscriptPage": 6,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Queen Conch",
+    "scientificName": "Aliger gigas",
+    "section": "I · Gastropods — Conchs",
+    "manuscriptPage": 8,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Florida Fighting Conch",
+    "scientificName": "Strombus alatus",
+    "section": "I · Gastropods — Conchs",
+    "manuscriptPage": 8,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "West Indian Fighting Conch",
+    "scientificName": "Strombus pugilis",
+    "section": "I · Gastropods — Conchs",
+    "manuscriptPage": 8,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Milk Conch",
+    "scientificName": "Macrostrombus costatus",
+    "section": "I · Gastropods — Conchs",
+    "manuscriptPage": 8,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Hawkwing Conch",
+    "scientificName": "Lobatus raninus",
+    "section": "I · Gastropods — Conchs",
+    "manuscriptPage": 9,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Rooster Tail Conch",
+    "scientificName": "Lobatus gallus",
+    "section": "I · Gastropods — Conchs",
+    "manuscriptPage": 9,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Spider Conchs",
+    "scientificName": "Lambis spp.",
+    "section": "I · Gastropods — Conchs",
+    "manuscriptPage": 9,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Dog Conch",
+    "scientificName": "Laevistrombus canarium",
+    "section": "I · Gastropods — Conchs",
+    "manuscriptPage": 9,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Lightning Whelk",
+    "scientificName": "Busycon sinistrum",
+    "section": "I · Gastropods — Whelks & related shells",
+    "manuscriptPage": 11,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Knobbed Whelk",
+    "scientificName": "Busycon carica",
+    "section": "I · Gastropods — Whelks & related shells",
+    "manuscriptPage": 11,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Channeled Whelk",
+    "scientificName": "Busycotypus canaliculatus",
+    "section": "I · Gastropods — Whelks & related shells",
+    "manuscriptPage": 11,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Pear Whelk",
+    "scientificName": "Busycotypus spiratus",
+    "section": "I · Gastropods — Whelks & related shells",
+    "manuscriptPage": 11,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Horse Conch",
+    "scientificName": "Triplofusus giganteus",
+    "section": "I · Gastropods — Whelks & related shells",
+    "manuscriptPage": 12,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Common Whelk",
+    "scientificName": "Buccinum undatum",
+    "section": "I · Gastropods — Whelks & related shells",
+    "manuscriptPage": 12,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Florida Crown Conch",
+    "scientificName": "Melongena corona",
+    "section": "I · Gastropods — Whelks & related shells",
+    "manuscriptPage": 12,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Frilled Dogwinkle",
+    "scientificName": "Nucella lamellosa",
+    "section": "I · Gastropods — Whelks & related shells",
+    "manuscriptPage": 12,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Channeled Dogwinkle",
+    "scientificName": "Nucella canaliculata",
+    "section": "I · Gastropods — Whelks & related shells",
+    "manuscriptPage": 13,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Atlantic Dogwhelk",
+    "scientificName": "Nucella lapillus",
+    "section": "I · Gastropods — Whelks & related shells",
+    "manuscriptPage": 13,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Nassarius & mud snails",
+    "scientificName": "Nassariidae",
+    "section": "I · Gastropods — Whelks & related shells",
+    "manuscriptPage": 13,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Eastern Mud Snail",
+    "scientificName": "Tritia obsoleta",
+    "section": "I · Gastropods — Whelks & related shells",
+    "manuscriptPage": 13,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Alphabet Cone",
+    "scientificName": "Conus spurius",
+    "section": "I · Gastropods — Cone shells",
+    "manuscriptPage": 15,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Florida Cone",
+    "scientificName": "Conus anabathrum",
+    "section": "I · Gastropods — Cone shells",
+    "manuscriptPage": 15,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Dusky Cone",
+    "scientificName": "Conidae",
+    "section": "I · Gastropods — Cone shells",
+    "manuscriptPage": 15,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Crown Cone",
+    "scientificName": "Conus regius",
+    "section": "I · Gastropods — Cone shells",
+    "manuscriptPage": 15,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Mouse Cone",
+    "scientificName": "Conus mus",
+    "section": "I · Gastropods — Cone shells",
+    "manuscriptPage": 16,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Textile Cone",
+    "scientificName": "Conus textile",
+    "section": "I · Gastropods — Cone shells",
+    "manuscriptPage": 16,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Geography Cone",
+    "scientificName": "Conus geographus",
+    "section": "I · Gastropods — Cone shells",
+    "manuscriptPage": 16,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Marbled Cone",
+    "scientificName": "Conus marmoreus",
+    "section": "I · Gastropods — Cone shells",
+    "manuscriptPage": 16,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Tiger Cowrie",
+    "scientificName": "Cypraea tigris",
+    "section": "I · Gastropods — Cowries & false cowries",
+    "manuscriptPage": 18,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Money Cowrie",
+    "scientificName": "Monetaria moneta",
+    "section": "I · Gastropods — Cowries & false cowries",
+    "manuscriptPage": 18,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Deer Cowrie",
+    "scientificName": "Macrocypraea cervus",
+    "section": "I · Gastropods — Cowries & false cowries",
+    "manuscriptPage": 18,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Golden Cowrie",
+    "scientificName": "Callistocypraea aurantium",
+    "section": "I · Gastropods — Cowries & false cowries",
+    "manuscriptPage": 18,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Map Cowrie",
+    "scientificName": "Leporicypraea mappa",
+    "section": "I · Gastropods — Cowries & false cowries",
+    "manuscriptPage": 18,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Ring Cowrie",
+    "scientificName": "Monetaria annulus",
+    "section": "I · Gastropods — Cowries & false cowries",
+    "manuscriptPage": 19,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Atlantic Gray Cowrie",
+    "scientificName": "Luria cinerea",
+    "section": "I · Gastropods — Cowries & false cowries",
+    "manuscriptPage": 19,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Flamingo Tongue",
+    "scientificName": "Cyphoma gibbosum",
+    "section": "I · Gastropods — Cowries & false cowries",
+    "manuscriptPage": 19,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Egg Cowries",
+    "scientificName": "Ovulidae",
+    "section": "I · Gastropods — Cowries & false cowries",
+    "manuscriptPage": 19,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Lace Murex",
+    "scientificName": "Chicoreus florifer",
+    "section": "I · Gastropods — Murex & rock shells",
+    "manuscriptPage": 21,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Apple Murex",
+    "scientificName": "Phyllonotus pomum",
+    "section": "I · Gastropods — Murex & rock shells",
+    "manuscriptPage": 21,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Rose Murex",
+    "scientificName": "Muricidae",
+    "section": "I · Gastropods — Murex & rock shells",
+    "manuscriptPage": 21,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Giant Eastern Murex",
+    "scientificName": "Muricidae",
+    "section": "I · Gastropods — Murex & rock shells",
+    "manuscriptPage": 21,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Pink-mouth Murex",
+    "scientificName": "Phyllonotus erythrostomus",
+    "section": "I · Gastropods — Murex & rock shells",
+    "manuscriptPage": 21,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Venus Comb Murex",
+    "scientificName": "Murex pecten",
+    "section": "I · Gastropods — Murex & rock shells",
+    "manuscriptPage": 22,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Florida Rock Snail",
+    "scientificName": "Stramonita haemastoma complex",
+    "section": "I · Gastropods — Murex & rock shells",
+    "manuscriptPage": 22,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Atlantic Oyster Drill",
+    "scientificName": "Urosalpinx cinerea",
+    "section": "I · Gastropods — Murex & rock shells",
+    "manuscriptPage": 22,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Coral Snails",
+    "scientificName": "Coralliophilinae",
+    "section": "I · Gastropods — Murex & rock shells",
+    "manuscriptPage": 22,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "True Tulip",
+    "scientificName": "Fasciolaria tulipa",
+    "section": "I · Gastropods — Tulips, volutes & fig shells",
+    "manuscriptPage": 24,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Banded Tulip",
+    "scientificName": "Cinctura lilium",
+    "section": "I · Gastropods — Tulips, volutes & fig shells",
+    "manuscriptPage": 24,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Junonia",
+    "scientificName": "Scaphella junonia",
+    "section": "I · Gastropods — Tulips, volutes & fig shells",
+    "manuscriptPage": 24,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Music Volute",
+    "scientificName": "Voluta musica",
+    "section": "I · Gastropods — Tulips, volutes & fig shells",
+    "manuscriptPage": 24,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Common Fig Shell",
+    "scientificName": "Ficus spp.",
+    "section": "I · Gastropods — Tulips, volutes & fig shells",
+    "manuscriptPage": 25,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Paper Fig Shell",
+    "scientificName": "Ficus spp.",
+    "section": "I · Gastropods — Tulips, volutes & fig shells",
+    "manuscriptPage": 25,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Mitre Shells",
+    "scientificName": "Mitridae",
+    "section": "I · Gastropods — Tulips, volutes & fig shells",
+    "manuscriptPage": 25,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Marginella Shells",
+    "scientificName": "Marginellidae",
+    "section": "I · Gastropods — Tulips, volutes & fig shells",
+    "manuscriptPage": 25,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Shark's Eye",
+    "scientificName": "Neverita duplicata",
+    "section": "I · Gastropods — Moon snails",
+    "manuscriptPage": 26,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Colorful Moon Snail",
+    "scientificName": "Naticidae",
+    "section": "I · Gastropods — Moon snails",
+    "manuscriptPage": 26,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Milk Moon Snail",
+    "scientificName": "Polinices lacteus",
+    "section": "I · Gastropods — Moon snails",
+    "manuscriptPage": 26,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Atlantic Moon Snail",
+    "scientificName": "Euspira heros",
+    "section": "I · Gastropods — Moon snails",
+    "manuscriptPage": 27,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Lewis's Moon Snail",
+    "scientificName": "Neverita lewisii",
+    "section": "I · Gastropods — Moon snails",
+    "manuscriptPage": 27,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Baby's Ear",
+    "scientificName": "Sinum perspectivum",
+    "section": "I · Gastropods — Moon snails",
+    "manuscriptPage": 27,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Florida Cerith",
+    "scientificName": "Cerithium atratum",
+    "section": "I · Gastropods — Augers, ceriths & tower shells",
+    "manuscriptPage": 28,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Dark Cerith",
+    "scientificName": "Cerithium spp.",
+    "section": "I · Gastropods — Augers, ceriths & tower shells",
+    "manuscriptPage": 28,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Common American Auger",
+    "scientificName": "Terebra dislocata",
+    "section": "I · Gastropods — Augers, ceriths & tower shells",
+    "manuscriptPage": 28,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Flame Auger",
+    "scientificName": "Terebridae",
+    "section": "I · Gastropods — Augers, ceriths & tower shells",
+    "manuscriptPage": 28,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Screw Shells",
+    "scientificName": "Turritellidae",
+    "section": "I · Gastropods — Augers, ceriths & tower shells",
+    "manuscriptPage": 28,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Tower Shells",
+    "scientificName": "Turritellidae & allies",
+    "section": "I · Gastropods — Augers, ceriths & tower shells",
+    "manuscriptPage": 29,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Precious Wentletrap",
+    "scientificName": "Epitonium scalare",
+    "section": "I · Gastropods — Augers, ceriths & tower shells",
+    "manuscriptPage": 29,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Angulate Wentletrap",
+    "scientificName": "Epitonium angulatum",
+    "section": "I · Gastropods — Augers, ceriths & tower shells",
+    "manuscriptPage": 29,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Other Wentletraps",
+    "scientificName": "Epitoniidae",
+    "section": "I · Gastropods — Augers, ceriths & tower shells",
+    "manuscriptPage": 29,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Scotch Bonnet",
+    "scientificName": "Semicassis granulata",
+    "section": "I · Gastropods — Helmets, tritons & tun shells",
+    "manuscriptPage": 30,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "King Helmet",
+    "scientificName": "Cassis tuberosa",
+    "section": "I · Gastropods — Helmets, tritons & tun shells",
+    "manuscriptPage": 30,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Queen Helmet",
+    "scientificName": "Cassis madagascariensis",
+    "section": "I · Gastropods — Helmets, tritons & tun shells",
+    "manuscriptPage": 30,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Emperor Helmet",
+    "scientificName": "Cassis cornuta",
+    "section": "I · Gastropods — Helmets, tritons & tun shells",
+    "manuscriptPage": 30,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Giant Tun",
+    "scientificName": "Tonna galea",
+    "section": "I · Gastropods — Helmets, tritons & tun shells",
+    "manuscriptPage": 31,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Atlantic Triton",
+    "scientificName": "Charonia variegata",
+    "section": "I · Gastropods — Helmets, tritons & tun shells",
+    "manuscriptPage": 31,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Giant Triton",
+    "scientificName": "Charonia tritonis",
+    "section": "I · Gastropods — Helmets, tritons & tun shells",
+    "manuscriptPage": 31,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Oregon Hairy Triton",
+    "scientificName": "Fusitriton oregonensis",
+    "section": "I · Gastropods — Helmets, tritons & tun shells",
+    "manuscriptPage": 31,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Sundial Shells",
+    "scientificName": "Architectonicidae",
+    "section": "I · Gastropods — Top, turban & sundial shells",
+    "manuscriptPage": 32,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Turban Shells",
+    "scientificName": "Turbinidae",
+    "section": "I · Gastropods — Top, turban & sundial shells",
+    "manuscriptPage": 32,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Magpie Shell",
+    "scientificName": "Cittarium pica",
+    "section": "I · Gastropods — Top, turban & sundial shells",
+    "manuscriptPage": 32,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Top Shells",
+    "scientificName": "Trochidae & allies",
+    "section": "I · Gastropods — Top, turban & sundial shells",
+    "manuscriptPage": 32,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Key West Star Snail",
+    "scientificName": "Lithopoma tectum",
+    "section": "I · Gastropods — Top, turban & sundial shells",
+    "manuscriptPage": 32,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Longspine Star Snail",
+    "scientificName": "Astralium spp.",
+    "section": "I · Gastropods — Top, turban & sundial shells",
+    "manuscriptPage": 33,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Brown Turban",
+    "scientificName": "Tegula brunnea",
+    "section": "I · Gastropods — Top, turban & sundial shells",
+    "manuscriptPage": 33,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Black Turban",
+    "scientificName": "Tegula funebralis",
+    "section": "I · Gastropods — Top, turban & sundial shells",
+    "manuscriptPage": 33,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Wavy Turban",
+    "scientificName": "Megastraea undosa",
+    "section": "I · Gastropods — Top, turban & sundial shells",
+    "manuscriptPage": 33,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Red Abalone",
+    "scientificName": "Haliotis rufescens",
+    "section": "I · Gastropods — Abalones, limpets & slipper shells",
+    "manuscriptPage": 34,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Green Abalone",
+    "scientificName": "Haliotis fulgens",
+    "section": "I · Gastropods — Abalones, limpets & slipper shells",
+    "manuscriptPage": 34,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Black Abalone",
+    "scientificName": "Haliotis cracherodii",
+    "section": "I · Gastropods — Abalones, limpets & slipper shells",
+    "manuscriptPage": 34,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Pink Abalone",
+    "scientificName": "Haliotis corrugata",
+    "section": "I · Gastropods — Abalones, limpets & slipper shells",
+    "manuscriptPage": 34,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Keyhole Limpets",
+    "scientificName": "Fissurellidae",
+    "section": "I · Gastropods — Abalones, limpets & slipper shells",
+    "manuscriptPage": 35,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Finger Limpet",
+    "scientificName": "Lottia digitalis",
+    "section": "I · Gastropods — Abalones, limpets & slipper shells",
+    "manuscriptPage": 35,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Owl Limpet",
+    "scientificName": "Lottia gigantea",
+    "section": "I · Gastropods — Abalones, limpets & slipper shells",
+    "manuscriptPage": 35,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Shield Limpets",
+    "scientificName": "Lottiidae & allies",
+    "section": "I · Gastropods — Abalones, limpets & slipper shells",
+    "manuscriptPage": 35,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Whitecap Limpet",
+    "scientificName": "Patelloida spp. & allies",
+    "section": "I · Gastropods — Abalones, limpets & slipper shells",
+    "manuscriptPage": 36,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Atlantic Slipper Shell",
+    "scientificName": "Crepidula fornicata",
+    "section": "I · Gastropods — Abalones, limpets & slipper shells",
+    "manuscriptPage": 36,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Spiny Slipper Shell",
+    "scientificName": "Bostrycapulus aculeatus complex",
+    "section": "I · Gastropods — Abalones, limpets & slipper shells",
+    "manuscriptPage": 36,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Bubble Shells",
+    "scientificName": "Haminoeidae & Bullidae",
+    "section": "I · Gastropods — Other small beach snails",
+    "manuscriptPage": 37,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Nerites",
+    "scientificName": "Neritidae",
+    "section": "I · Gastropods — Other small beach snails",
+    "manuscriptPage": 37,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Marsh Periwinkle",
+    "scientificName": "Littoraria irrorata",
+    "section": "I · Gastropods — Other small beach snails",
+    "manuscriptPage": 37,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Common Periwinkle",
+    "scientificName": "Littorina littorea",
+    "section": "I · Gastropods — Other small beach snails",
+    "manuscriptPage": 37,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Dove Shells",
+    "scientificName": "Columbellidae",
+    "section": "I · Gastropods — Other small beach snails",
+    "manuscriptPage": 38,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Button Shells",
+    "scientificName": "Various families",
+    "section": "I · Gastropods — Other small beach snails",
+    "manuscriptPage": 38,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Vitrinellas",
+    "scientificName": "Tornidae & allies",
+    "section": "I · Gastropods — Other small beach snails",
+    "manuscriptPage": 38,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Rissoid Shells",
+    "scientificName": "Rissoidae & allies",
+    "section": "I · Gastropods — Other small beach snails",
+    "manuscriptPage": 38,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Pyramid Snails",
+    "scientificName": "Pyramidellidae",
+    "section": "I · Gastropods — Other small beach snails",
+    "manuscriptPage": 39,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Worm Snails",
+    "scientificName": "Vermetidae",
+    "section": "I · Gastropods — Other small beach snails",
+    "manuscriptPage": 39,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  },
+  {
+    "name": "Sea Butterfly Shells",
+    "scientificName": "Thecosomata",
+    "section": "I · Gastropods — Other small beach snails",
+    "manuscriptPage": 39,
+    "taxonomyStatus": "Manuscript name — pending verification"
+  }
+]
